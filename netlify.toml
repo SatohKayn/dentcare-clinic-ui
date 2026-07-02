@@ -1,0 +1,4 @@
+# Plain static HTML site: no build step, serve from the repo root.
+[build]
+  publish = "."
+  command = ""
